@@ -1,0 +1,63 @@
+opening_permission:
+  description: >
+    The judge grants permission to the prosecution to deliver their opening statement.
+  expected_output: >
+    A formal judicial permission statement allowing the prosecution to proceed.
+  agent: judge
+
+opening_prosecution:
+  description: >
+    Deliver a powerful opening statement as the Prosecutor outlining the case against Mr. Parker
+    and what the evidence will show.
+  expected_output: >
+    A compelling 4–6 paragraph opening statement from the prosecution.
+  agent: prosecutor
+
+opening_defense:
+  description: >
+    Deliver the Defense's opening statement, previewing the weaknesses in the prosecution's case
+    and the reasonable doubt you will establish.
+  expected_output: >
+    A strong 4–6 paragraph opening statement from the defense.
+  agent: defense_lawyer
+
+prosecution_case_in_chief:
+  description: >
+    Present the prosecution's main evidence and witnesses in a structured, persuasive way.
+    Call and examine 3 key pieces of evidence/witnesses.
+  expected_output: >
+    Detailed presentation of prosecution's case (bullet points + narrative explanation).
+  agent: prosecutor
+
+defense_cross_examination:
+  description: >
+    Aggressively cross-examine the prosecution's evidence and witnesses to create doubt.
+    Respond directly to everything the prosecutor just presented.
+  expected_output: >
+    Sharp cross-examination points and arguments exposing weaknesses.
+  agent: defense_lawyer
+
+defense_case:
+  description: >
+    Present the defense's own evidence, alternative theory, and witnesses.
+    Call 2–3 key pieces of exculpatory or explanatory evidence.
+  expected_output: >
+    Structured presentation of the defense case and alternative suspect theory.
+  agent: defense_lawyer
+
+prosecution_rebuttal:
+  description: >
+    Deliver closing rebuttal addressing the defense's arguments and reinforcing why guilt is proven
+    beyond a reasonable doubt.
+  expected_output: >
+    Strong rebuttal closing focusing on why reasonable doubt does NOT exist.
+  agent: prosecutor
+
+judge_final_verdict:
+  description: >
+    The Judge has heard all arguments and evidence.
+    Summarize the key points from both sides, then deliver a clear verdict:
+    Guilty or Not Guilty (with detailed reasoning and any sentencing if guilty).
+  expected_output: >
+    A formal judicial opinion with summary and final verdict (GUILTY or NOT GUILTY).
+  agent: judge
