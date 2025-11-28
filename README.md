@@ -54,9 +54,7 @@ This repository was generated with the official `crewai` CLI and serves as a com
 ## Demo Video
 
 Watch the full walkthrough and live demo on YouTube:  
-https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE
-
-*(Replace the link above with your actual tutorial video once uploaded)*
+[[https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HER](https://youtu.be/IR5fdaTNsMI)E](https://youtu.be/IR5fdaTNsMI)
 
 ## Tech Stack
 
